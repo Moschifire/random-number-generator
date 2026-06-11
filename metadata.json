@@ -1,0 +1,6 @@
+{
+  "name": "Random Number Generator",
+  "description": "A clean, modern random number generator with custom ranges, history logging, and stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
